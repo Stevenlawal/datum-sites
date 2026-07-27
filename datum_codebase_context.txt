@@ -1,0 +1,2466 @@
+==================================================
+DATUM CODEBASE COMPLETE SYSTEM CONTEXT
+==================================================
+
+==================================================
+DIRECTORY: previews\glass_pro
+FILE: base.html
+RELATIVE PATH: previews\glass_pro\base.html
+==================================================
+```
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Glass Pro | Preview</title>
+    <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/3.4.0/model-viewer.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="forge-container">
+        
+        <div class="section-divider">Section 01: Global Branding</div>
+
+        <header class="glass-nav">
+            <div class="logo brand-title">YOUR BRAND</div>
+            <nav class="nav-links">
+                <a href="#">Link 01</a>
+                <a href="#">Link 02</a>
+                <a href="#">Link 03</a>
+            </nav>
+        </header>
+
+        <div class="section-divider">Section 02: Main Media Feature</div>
+
+        <section class="hero-section">
+            <div class="hero-text">
+                <span class="badge">TEMPLATE 01: GLASS PRO</span>
+                <h1>Your Core<br>Statement<br>Here</h1>
+                <p>This layout zone is your hook. You define the headlines, body text, and primary media asset. Through the bot, you can seamlessly embed an interactive 3D model, deploy a standard high-res image canvas, or leave it entirely text-driven.</p>
+            </div>
+            
+            <div class="hero-visual">
+                <model-viewer 
+                    src="intake-manifold.glb" 
+                    alt="Interactive 3D Preview Asset" 
+                    auto-rotate 
+                    camera-controls 
+                    interaction-prompt="none"
+                    touch-action="none"
+                    min-camera-orbit="auto auto auto"
+                    max-camera-orbit="auto auto auto"
+                    shadow-intensity="1"
+                    exposure="1.2">
+                </model-viewer>
+                <div class="glow-sphere"></div>
+            </div>
+        </section>
+
+        <div class="section-divider">Section 03: Dynamic Content Grid</div>
+
+        <div class="content-stack">
+            <div class="project-grid">
+                <div class="project-card">
+                    <div class="card-media">
+                        <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&q=80&w=400" class="card-img">
+                    </div>
+                    <div class="card-content">
+                        <h3>Custom Block A</h3>
+                        <p>This block adapts dynamically to whatever you feed it. Use it to present portfolio collections, highlight specialized services, frame case studies, or showcase individual creative assets.</p>
+                    </div>
+                </div>
+                
+                <div class="project-card">
+                    <div class="card-media">
+                        <img src="https://images.unsplash.com/photo-1614850523296-d8c1af93d400?auto=format&fit=crop&q=80&w=400" class="card-img">
+                    </div>
+                    <div class="card-content">
+                        <h3>Custom Block B</h3>
+                        <p>Expand your layout footprint with structural sub-cards. Populate them with descriptions, specifications, external links, or supplementary image resources built on the fly by the bot.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="section-divider">Section 04: Footer Info</div>
+
+        <footer class="datum-footer">
+            <p>Powered by <a href="https://datum.bot" class="datum-link">Datum Bot</a></p>
+        </footer>
+    </div>
+</body>
+</html>
+```
+
+==================================================
+DIRECTORY: previews\glass_pro
+FILE: preview.html
+RELATIVE PATH: previews\glass_pro\preview.html
+==================================================
+```
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Glass Pro | Preview</title>
+    <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/3.4.0/model-viewer.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="forge-container">
+        
+        <div class="section-divider">Section 01: Global Branding</div>
+
+        <header class="glass-nav">
+            <div class="logo brand-title">YOUR BRAND</div>
+            <nav class="nav-links">
+                <a href="#">Projects</a>
+                <a href="#">About</a>
+                <a href="#">Contact</a>
+            </nav>
+        </header>
+
+        <div class="section-divider">Section 02: Main Media Feature</div>
+
+        <section class="hero-section">
+            <div class="hero-text">
+                <span class="badge">TEMPLATE 01: GLASS PRO</span>
+                <h1>Your Core<br>Statement<br>Here</h1>
+                <p>This layout zone is your hook. You define the headlines, body text, and primary media asset. Through the bot, you can seamlessly embed an interactive 3D model, deploy a standard high-res image canvas, or leave it entirely text-driven.</p>
+            </div>
+            
+            <div class="hero-visual">
+                <model-viewer 
+                    src="Intake-manifold-glb.glb" 
+                    alt="Interactive 3D Preview Asset" 
+                    auto-rotate 
+                    camera-controls 
+                    interaction-prompt="none"
+                    touch-action="none"
+                    min-camera-orbit="auto auto auto"
+                    max-camera-orbit="auto auto auto"
+                    shadow-intensity="1"
+                    exposure="1.2">
+                </model-viewer>
+                <div class="glow-sphere"></div>
+            </div>
+        </section>
+
+        <div class="section-divider">Section 03: Dynamic Content Grid</div>
+
+        <div class="content-stack">
+            <div class="project-grid">
+                <div class="project-card">
+                    <div class="card-media">
+                        <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&q=80&w=400" class="card-img">
+                    </div>
+                    <div class="card-content">
+                        <h3>Custom Block A</h3>
+                        <p>This block adapts dynamically to whatever you feed it. Use it to present portfolio collections, highlight specialized services, frame case studies, or showcase individual creative assets.</p>
+                    </div>
+                </div>
+                
+                <div class="project-card">
+                    <div class="card-media">
+                        <img src="https://images.unsplash.com/photo-1614850523296-d8c1af93d400?auto=format&fit=crop&q=80&w=400" class="card-img">
+                    </div>
+                    <div class="card-content">
+                        <h3>Custom Block B</h3>
+                        <p>Expand your layout footprint with structural sub-cards. Populate them with descriptions, specifications, external links, or supplementary image resources built on the fly by the bot.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="section-divider">Section 04: Footer Info</div>
+
+        <footer class="datum-footer">
+            <p>Powered by <a href="https://datum.bot" class="datum-link">Datum Bot</a></p>
+        </footer>
+    </div>
+</body>
+</html>
+```
+
+==================================================
+DIRECTORY: previews\glass_pro
+FILE: style.css
+RELATIVE PATH: previews\glass_pro\style.css
+==================================================
+```
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap');
+
+:root {
+    --bg: #050505;
+    --red: #ff3b3b;
+    --glass: rgba(255, 255, 255, 0.03);
+    --border: rgba(255, 255, 255, 0.08);
+}
+
+* { 
+    margin: 0; 
+    padding: 0; 
+    box-sizing: border-box; 
+}
+
+body { 
+    background: var(--bg); 
+    color: white; 
+    font-family: 'Inter', sans-serif; 
+    line-height: 1.6;
+    overflow-x: hidden; 
+}
+
+.forge-container { 
+    max-width: 1200px; 
+    margin: 0 auto; 
+    padding: 40px 20px; 
+}
+
+/* NAVIGATION */
+.glass-nav { 
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center;
+    padding: 15px 30px; 
+    background: var(--glass); 
+    border: 1px solid var(--border); 
+    border-radius: 20px; 
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    margin-bottom: 80px;
+}
+
+.brand-title {
+    font-weight: 900;
+    letter-spacing: 4px; 
+    text-transform: uppercase;
+    background: linear-gradient(to right, var(--red), #ff7b7b);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.nav-links { 
+    display: flex; 
+    align-items: center; 
+    gap: 25px; 
+}
+
+.nav-links a {
+    color: rgba(255, 255, 255, 0.7);
+    text-decoration: none;
+    font-size: 0.85rem;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover { 
+    color: var(--red); 
+}
+
+/* HERO SECTION */
+.hero-section {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    min-height: 70vh;
+    margin-bottom: 100px;
+}
+
+.hero-text { 
+    flex: 0 1 55%;
+    z-index: 5;
+}
+
+.hero-visual { 
+    flex: 0 1 40%;
+    position: relative; 
+    display: flex; 
+    justify-content: center; 
+    align-items: center;
+    width: 100%;
+}
+
+h1 {
+    font-size: clamp(2.5rem, 6vw, 5.5rem); 
+    font-weight: 900;
+    line-height: 1.0; 
+    letter-spacing: -2px;
+    margin: 20px 0;
+    text-transform: uppercase;
+}
+
+.badge { 
+    color: var(--red); 
+    font-size: 0.7rem; 
+    font-weight: 700; 
+    letter-spacing: 3px; 
+}
+
+.hero-text p { 
+    color: rgba(255,255,255,0.5); 
+    font-size: 1.1rem; 
+    max-width: 480px; 
+}
+
+/* VISUAL MEDIA STYLING */
+.hero-visual img, model-viewer { 
+    width: 100%; 
+    height: auto; 
+    aspect-ratio: 1 / 1; 
+    max-height: 450px;
+    border-radius: 30px; 
+    border: 1px solid var(--border); 
+    object-fit: cover;
+    z-index: 2; 
+}
+
+.glow-sphere { 
+    position: absolute; 
+    width: 120%; 
+    height: 120%; 
+    background: radial-gradient(circle, rgba(255,59,59,0.12) 0%, transparent 70%); 
+    filter: blur(50px); 
+    z-index: 1; 
+}
+
+/* PROJECT GRID */
+.project-grid { 
+    display: grid; 
+    grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); 
+    gap: 30px; 
+}
+
+.project-card { 
+    background: var(--glass); 
+    border: 1px solid var(--border); 
+    border-radius: 24px; 
+    overflow: hidden; 
+}
+
+.card-media { 
+    width: 100%; 
+    height: 250px; 
+    background: #000; 
+}
+
+.card-img { 
+    width: 100%; 
+    height: 100%; 
+    object-fit: cover; 
+    opacity: 0.8; 
+}
+
+.card-content { 
+    padding: 30px; 
+}
+
+.card-content h3 { 
+    font-size: 1.5rem; 
+    margin-bottom: 10px; 
+}
+
+.card-content p { 
+    color: rgba(255,255,255,0.5); 
+    font-size: 0.95rem; 
+}
+
+/* FOOTER */
+.datum-footer {
+    margin-top: 120px;
+    padding: 40px 0;
+    text-align: center;
+    border-top: 1px solid var(--border);
+}
+
+.datum-footer p { 
+    font-size: 0.8rem; 
+    color: rgba(255, 255, 255, 0.3); 
+}
+
+.datum-link { 
+    color: var(--red); 
+    text-decoration: none; 
+    font-weight: 700; 
+}
+
+/* SECTION VISUALIZER LABELS */
+.section-divider {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    margin: 40px 0;
+    color: rgba(255, 255, 255, 0.2);
+    font-size: 0.65rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+.section-divider::before, .section-divider::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: linear-gradient(to right, transparent, var(--border), transparent);
+}
+
+/* ==========================================================================
+   MEDIA QUERY: RESPONSIVE SCREEN BREAKPOINTS (768px and down)
+   ========================================================================== */
+@media (max-width: 768px) {
+    .forge-container {
+        padding: 20px 15px; 
+    }
+
+    .glass-nav {
+        padding: 15px 20px;
+        margin-bottom: 50px;
+    }
+
+    .hero-section {
+        flex-direction: column; 
+        text-align: center;
+        gap: 50px;
+        min-height: auto;
+        margin-bottom: 80px;
+    }
+
+    .hero-text {
+        flex: 0 0 100%;
+        order: 1; 
+    }
+
+    .hero-text p {
+        margin: 0 auto; 
+        font-size: 1rem;
+    }
+
+    .hero-visual {
+        flex: 0 0 100%;
+        order: 2; 
+        max-width: 380px; 
+        margin: 0 auto;
+    }
+    
+    .hero-visual img, model-viewer {
+        max-height: 380px;
+    }
+
+    h1 {
+        line-height: 1.1;
+        margin: 15px 0;
+    }
+}
+
+/* MOBILE EMBRACING STACK BREAKPOINT (540px and down) */
+@media (max-width: 540px) {
+    .glass-nav {
+        flex-direction: column; /* Stacks Brand above Navigation completely */
+        gap: 12px;
+        padding: 18px 15px;
+        border-radius: 16px;
+    }
+
+    .brand-title {
+        font-size: 1.1rem;
+        letter-spacing: 3px;
+    }
+
+    .nav-links {
+        width: 100%;
+        justify-content: center; /* Beautiful horizontal line of menu links centered underneath */
+        gap: 28px; 
+        border-top: 1px solid rgba(255, 255, 255, 0.06); /* Clean inner partition line */
+        padding-top: 10px;
+    }
+
+    .nav-links a {
+        font-size: 0.8rem;
+        letter-spacing: 0.5px;
+    }
+}
+```
+
+==================================================
+DIRECTORY: previews\obsidian_grid
+FILE: base.html
+RELATIVE PATH: previews\obsidian_grid\base.html
+==================================================
+```
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="{{ site.hero.text if site.hero else 'DATUM portfolio website' }}">
+    <title>{{ site.page_title or ((site.brand_name or 'DATUM') ~ ' | Portfolio') }}</title>
+
+    <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/3.4.0/model-viewer.min.js"></script>
+    <link rel="stylesheet" href="{{ site.stylesheet_url }}">
+</head>
+<body>
+    <div class="ambient ambient-one" aria-hidden="true"></div>
+    <div class="ambient ambient-two" aria-hidden="true"></div>
+
+    {% set hero = site.hero or {} %}
+    {% set showcase = site.showcase or {} %}
+    {% set proof = site.proof or {} %}
+    {% set contact = site.contact or {} %}
+    {% set template_assets = site.template_root ~ '/assets' %}
+
+    <main class="site-shell" id="top">
+        <div class="section-guide section-guide-first">
+            <div class="section-guide-left">
+                <span class="section-number">01</span>
+                <span class="section-name">Global identity</span>
+            </div>
+            <span class="section-input">Identity system</span>
+        </div>
+
+        <header class="site-nav">
+            <a class="brand-lockup" href="#top">
+                {% if site.brand_logo_url %}
+                    <img class="brand-logo-image" src="{{ site.brand_logo_url }}" alt="{{ site.brand_name }}">
+                {% else %}
+                    <span class="brand-mark" aria-hidden="true"></span>
+                {% endif %}
+                <span>
+                    <strong>{{ site.brand_name or 'YOUR BRAND' }}</strong>
+                    <small>{{ site.brand_descriptor or site.project_name or 'Selected work and ideas' }}</small>
+                </span>
+            </a>
+
+            {% if site.nav_links %}
+                <nav class="nav-links" aria-label="Portfolio navigation">
+                    {% for link in site.nav_links %}
+                        <a href="{{ link.href }}">{{ link.label }}</a>
+                    {% endfor %}
+                </nav>
+            {% endif %}
+        </header>
+
+        {% if site.identity_cards %}
+            <section class="identity-extra-grid">
+                {% for card in site.identity_cards %}
+                    <article class="identity-extra-card panel">
+                        <div class="card-kicker">{{ card.kicker or 'Identity detail' }}</div>
+                        {% if card.media_url %}
+                            {% if card.media_type == 'model_3d' %}
+                                <div class="media-stage identity-media-stage" data-model-stage>
+                                    <img class="media-fallback" src="{{ template_assets }}/model-poster.svg" alt="3D identity preview">
+                                    <model-viewer
+                                        src="{{ card.media_url }}"
+                                        poster="{{ template_assets }}/model-poster.svg"
+                                        alt="{{ card.media_alt or card.title }}"
+                                        auto-rotate camera-controls interaction-prompt="none"
+                                        shadow-intensity="1" exposure="1.05" touch-action="pan-y">
+                                    </model-viewer>
+                                </div>
+                            {% else %}
+                                <img class="identity-card-image" src="{{ card.media_url }}" alt="{{ card.media_alt or card.title }}">
+                            {% endif %}
+                        {% endif %}
+                        {% if card.title %}<h3>{{ card.title }}</h3>{% endif %}
+                        {% if card.body %}<p>{{ card.body }}</p>{% endif %}
+                    </article>
+                {% endfor %}
+            </section>
+        {% endif %}
+
+        {% if hero.visible %}
+            <div class="section-guide">
+                <div class="section-guide-left">
+                    <span class="section-number">02</span>
+                    <span class="section-name">Signature hero</span>
+                </div>
+                <span class="section-input">Primary statement and media</span>
+            </div>
+
+            <section class="hero-panel panel {% if not hero.media_items %}hero-panel-text-only{% endif %}" id="hero">
+                <div class="panel-grid" aria-hidden="true"></div>
+
+                {% if hero.heading or hero.text %}
+                    <div class="hero-copy">
+                        <div class="eyebrow">
+                            <span class="eyebrow-dot" aria-hidden="true"></span>
+                            {{ hero.eyebrow or 'Portfolio / Selected work' }}
+                        </div>
+
+                        {% if hero.heading %}
+                            <h1>{{ hero.heading }}</h1>
+                        {% endif %}
+
+                        {% if hero.text %}
+                            <p>{{ hero.text }}</p>
+                        {% endif %}
+
+                        {% if hero.tags %}
+                            <div class="hero-tags">
+                                {% for tag in hero.tags %}
+                                    <span>{{ tag }}</span>
+                                {% endfor %}
+                            </div>
+                        {% endif %}
+                    </div>
+                {% endif %}
+
+                {% if hero.media_items %}
+                    <div class="hero-media">
+                        <div class="hero-media-grid hero-media-count-{{ [hero.media_items|length, 4]|min }}">
+                            {% for media in hero.media_items %}
+                                {% if media.media_type == 'model_3d' %}
+                                    <div class="media-stage media-stage-hero hero-media-item" data-model-stage>
+                                        <img class="media-fallback" src="{{ template_assets }}/model-poster.svg" alt="3D model preview">
+                                        <model-viewer
+                                            src="{{ media.media_url }}"
+                                            poster="{{ template_assets }}/model-poster.svg"
+                                            alt="{{ media.media_alt or 'Interactive 3D model' }}"
+                                            auto-rotate
+                                            camera-controls
+                                            interaction-prompt="none"
+                                            shadow-intensity="1.2"
+                                            exposure="1.05"
+                                            touch-action="pan-y">
+                                        </model-viewer>
+                                        <div class="media-stage-top">
+                                            <span>Interactive object</span>
+                                            <span>Drag to rotate</span>
+                                        </div>
+                                        {% if media.caption %}
+                                            <div class="media-caption">{{ media.caption }}</div>
+                                        {% endif %}
+                                    </div>
+                                {% else %}
+                                    <figure class="media-stage media-stage-hero image-stage hero-media-item">
+                                        <img class="hero-image" src="{{ media.media_url }}" alt="{{ media.media_alt or 'Portfolio image' }}">
+                                        {% if media.caption %}
+                                            <figcaption class="media-caption">{{ media.caption }}</figcaption>
+                                        {% endif %}
+                                    </figure>
+                                {% endif %}
+                            {% endfor %}
+                        </div>
+                    </div>
+                {% endif %}
+
+                {% for stat in hero.stats %}
+                    <div class="hero-stat {% if loop.index == 1 %}hero-stat-one{% else %}hero-stat-two{% endif %}">
+                        <strong>{{ stat.value }}</strong>
+                        <span>{{ stat.label }}</span>
+                    </div>
+                {% endfor %}
+            </section>
+        {% endif %}
+
+        {% if showcase.visible %}
+            <div class="section-guide" id="projects">
+                <div class="section-guide-left">
+                    <span class="section-number">03</span>
+                    <span class="section-name">{{ showcase.title or 'Flexible showcase' }}</span>
+                </div>
+                <span class="section-input">Selected work and content blocks</span>
+            </div>
+
+            <section class="showcase {{ showcase.layout_class }}">
+                {% for card in showcase.cards %}
+                    <article class="project-card panel
+                        {% if loop.first and card.media_url %}project-card-feature
+                        {% elif card.media_url %}project-card-media
+                        {% else %}project-card-text{% endif %}">
+
+                        {% if loop.first and card.media_url %}
+                            {% if card.title or card.body %}
+                                <div class="project-copy">
+                                    <div class="card-kicker">{{ card.kicker or 'Featured project' }}</div>
+                                    {% if card.title %}<h2>{{ card.title }}</h2>{% endif %}
+                                    {% if card.body %}<p>{{ card.body }}</p>{% endif %}
+                                </div>
+                            {% endif %}
+
+                            <div class="project-media {% if not card.title and not card.body %}project-media-full{% endif %}">
+                                {% if card.media_type == 'model_3d' %}
+                                    <div class="media-stage compact-model-stage" data-model-stage>
+                                        <img class="media-fallback" src="{{ template_assets }}/model-poster.svg" alt="3D project preview">
+                                        <model-viewer
+                                            src="{{ card.media_url }}"
+                                            poster="{{ template_assets }}/model-poster.svg"
+                                            alt="{{ card.media_alt or card.title }}"
+                                            auto-rotate camera-controls interaction-prompt="none"
+                                            shadow-intensity="1" exposure="1.05" touch-action="pan-y">
+                                        </model-viewer>
+                                    </div>
+                                {% else %}
+                                    <img src="{{ card.media_url }}" alt="{{ card.media_alt or card.title }}">
+                                {% endif %}
+                            </div>
+                        {% elif card.media_url %}
+                            <div class="card-topline">
+                                <span>{{ card.kicker or 'Visual block' }}</span>
+                                <span>{{ '3D model' if card.media_type == 'model_3d' else 'Image' }}</span>
+                            </div>
+
+                            {% if card.media_type == 'model_3d' %}
+                                <div class="media-stage compact-model-stage" data-model-stage>
+                                    <img class="media-fallback" src="{{ template_assets }}/model-poster.svg" alt="3D project preview">
+                                    <model-viewer
+                                        src="{{ card.media_url }}"
+                                        poster="{{ template_assets }}/model-poster.svg"
+                                        alt="{{ card.media_alt or card.title }}"
+                                        auto-rotate camera-controls interaction-prompt="none"
+                                        shadow-intensity="1" exposure="1.05" touch-action="pan-y">
+                                    </model-viewer>
+                                </div>
+                            {% else %}
+                                <img class="project-card-image" src="{{ card.media_url }}" alt="{{ card.media_alt or card.title }}">
+                            {% endif %}
+
+                            {% if card.title or card.body %}
+                                <div class="project-card-footer">
+                                    {% if card.title %}<h3>{{ card.title }}</h3>{% endif %}
+                                    {% if card.body %}<span>{{ card.body }}</span>{% endif %}
+                                </div>
+                            {% endif %}
+                        {% else %}
+                            <div class="card-topline">
+                                <span>{{ card.kicker or 'Editorial block' }}</span>
+                                <span>{{ "%02d" % loop.index }}</span>
+                            </div>
+                            <div>
+                                <div class="large-index">{{ "%02d" % loop.index }}</div>
+                                {% if card.title %}<h3>{{ card.title }}</h3>{% endif %}
+                                {% if card.body %}<p>{{ card.body }}</p>{% endif %}
+                            </div>
+                            <div class="signal-line" aria-hidden="true"><span></span></div>
+                        {% endif %}
+                    </article>
+                {% endfor %}
+            </section>
+        {% endif %}
+
+        {% if proof.visible %}
+            <div class="section-guide" id="proof">
+                <div class="section-guide-left">
+                    <span class="section-number">04</span>
+                    <span class="section-name">{{ proof.title or 'Proof and process' }}</span>
+                </div>
+                <span class="section-input">Outcomes, media, services, or stages</span>
+            </div>
+
+            <section class="proof-panel panel">
+                <div class="proof-intro">
+                    <div class="card-kicker">{{ proof.kicker or 'Evidence and method' }}</div>
+                    {% if proof.heading %}<h2>{{ proof.heading }}</h2>{% endif %}
+                    {% if proof.text %}<p>{{ proof.text }}</p>{% endif %}
+                </div>
+
+                {% if proof.cards %}
+                    <div class="proof-card-grid">
+                        {% for card in proof.cards %}
+                            <article class="proof-flex-card proof-flex-card-{{ card.kind }}">
+                                <div class="metric-label">{{ card.label or ('Item ' ~ loop.index) }}</div>
+
+                                {% if card.media_url %}
+                                    {% if card.media_type == 'model_3d' %}
+                                        <div class="media-stage proof-media-stage" data-model-stage>
+                                            <img class="media-fallback" src="{{ template_assets }}/model-poster.svg" alt="3D evidence preview">
+                                            <model-viewer
+                                                src="{{ card.media_url }}"
+                                                poster="{{ template_assets }}/model-poster.svg"
+                                                alt="{{ card.media_alt or card.title }}"
+                                                auto-rotate camera-controls interaction-prompt="none"
+                                                shadow-intensity="1" exposure="1.05" touch-action="pan-y">
+                                            </model-viewer>
+                                        </div>
+                                    {% else %}
+                                        <img class="proof-card-image" src="{{ card.media_url }}" alt="{{ card.media_alt or card.title }}">
+                                    {% endif %}
+                                {% else %}
+                                    <strong>{{ card.metric or ("%02d" % loop.index) }}</strong>
+                                {% endif %}
+
+                                {% if card.title %}<h3>{{ card.title }}</h3>{% endif %}
+                                {% if card.body %}<p>{{ card.body }}</p>{% endif %}
+                            </article>
+                        {% endfor %}
+                    </div>
+                {% endif %}
+
+                {% if proof.steps %}
+                    <div class="process-rail">
+                        {% for step in proof.steps %}
+                            <article class="process-step">
+                                <span>{{ "%02d" % loop.index }}</span>
+                                <div>
+                                    <h3>{{ step.title }}</h3>
+                                    <p>{{ step.body }}</p>
+                                </div>
+                            </article>
+                        {% endfor %}
+                    </div>
+                {% endif %}
+            </section>
+        {% endif %}
+
+        {% if contact.visible %}
+            <div class="section-guide">
+                <div class="section-guide-left">
+                    <span class="section-number">05</span>
+                    <span class="section-name">Contact and footer</span>
+                </div>
+                <span class="section-input">Closing identity</span>
+            </div>
+
+            <footer class="contact-panel panel" id="contact">
+                <div>
+                    <div class="card-kicker">{{ contact.kicker or 'Start a conversation' }}</div>
+                    {% if contact.heading %}<h2>{{ contact.heading }}</h2>{% endif %}
+                    {% if contact.text %}<p class="contact-copy">{{ contact.text }}</p>{% endif %}
+                </div>
+
+                <div class="contact-actions">
+                    {% if contact.primary_url %}
+                        <a href="{{ contact.primary_url }}" rel="noopener noreferrer">
+                            {{ contact.primary_label or 'Get in touch' }} <span>↗</span>
+                        </a>
+                    {% endif %}
+                    {% if contact.links %}
+                        <div class="social-links">
+                            {% for link in contact.links %}
+                                <a href="{{ link.url }}" rel="noopener noreferrer">{{ link.label }}</a>
+                            {% endfor %}
+                        </div>
+                    {% endif %}
+                </div>
+
+                {% if contact.media_items %}
+                    <div class="contact-media-grid">
+                        {% for media in contact.media_items %}
+                            {% if media.media_type == 'model_3d' %}
+                                <div class="media-stage contact-media-item" data-model-stage>
+                                    <img class="media-fallback" src="{{ template_assets }}/model-poster.svg" alt="3D contact preview">
+                                    <model-viewer
+                                        src="{{ media.media_url }}"
+                                        poster="{{ template_assets }}/model-poster.svg"
+                                        alt="{{ media.media_alt }}"
+                                        auto-rotate camera-controls interaction-prompt="none"
+                                        shadow-intensity="1" exposure="1.05" touch-action="pan-y">
+                                    </model-viewer>
+                                </div>
+                            {% else %}
+                                <figure class="contact-media-item">
+                                    <img src="{{ media.media_url }}" alt="{{ media.media_alt }}">
+                                    {% if media.caption %}<figcaption>{{ media.caption }}</figcaption>{% endif %}
+                                </figure>
+                            {% endif %}
+                        {% endfor %}
+                    </div>
+                {% endif %}
+
+                <div class="footer-line">
+                    <span>{{ contact.footer_left }}</span>
+                    <span>{{ contact.footer_right }}</span>
+                </div>
+            </footer>
+        {% endif %}
+    </main>
+
+    <script>
+        document.querySelectorAll("[data-model-stage]").forEach((stage) => {
+            const model = stage.querySelector("model-viewer");
+            if (!model) return;
+            model.addEventListener("load", () => stage.classList.add("model-ready"));
+            model.addEventListener("error", () => stage.classList.remove("model-ready"));
+        });
+    </script>
+</body>
+</html>
+
+```
+
+==================================================
+DIRECTORY: previews\obsidian_grid
+FILE: preview.html
+RELATIVE PATH: previews\obsidian_grid\preview.html
+==================================================
+```
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Obsidian Grid — a premium modular DATUM portfolio template.">
+    <title>Obsidian Grid | DATUM Preview</title>
+
+    <script
+        type="module"
+        src="https://ajax.googleapis.com/ajax/libs/model-viewer/3.4.0/model-viewer.min.js">
+    </script>
+
+    <link rel="stylesheet" href="/templates/obsidian_grid/style.css">
+</head>
+<body>
+    <div class="ambient ambient-one" aria-hidden="true"></div>
+    <div class="ambient ambient-two" aria-hidden="true"></div>
+
+    <main class="site-shell">
+        <div class="section-guide section-guide-first">
+            <div class="section-guide-left">
+                <span class="section-number">01</span>
+                <span class="section-name">Global identity</span>
+            </div>
+            <span class="section-input">Bot inputs: brand name · professional links</span>
+        </div>
+
+        <header class="site-nav">
+            <a class="brand-lockup" href="#hero">
+                <span class="brand-mark" aria-hidden="true"></span>
+                <span>
+                    <strong>NOVA SYSTEMS</strong>
+                    <small>Research · Design · Technology</small>
+                </span>
+            </a>
+
+            <nav class="nav-links" aria-label="Portfolio navigation">
+                <a href="#projects">Projects</a>
+                <a href="#proof">Proof</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </header>
+
+        <div class="section-guide">
+            <div class="section-guide-left">
+                <span class="section-number">02</span>
+                <span class="section-name">Signature hero</span>
+            </div>
+            <span class="section-input">Bot inputs: one headline · intro text · image or .glb</span>
+        </div>
+
+        <section class="hero-panel panel" id="hero">
+            <div class="panel-grid" aria-hidden="true"></div>
+            <div class="hero-copy">
+                <div class="eyebrow">
+                    <span class="eyebrow-dot" aria-hidden="true"></span>
+                    Digital product and systems studio
+                </div>
+
+                <h1>
+                    Ideas engineered
+                    <span>into useful systems.</span>
+                </h1>
+
+                <p>
+                    We turn research, strategy, and technical craft into products
+                    people can understand, use, and trust.
+                </p>
+
+                <div class="hero-tags" aria-label="Core disciplines">
+                    <span>Product systems</span>
+                    <span>Research</span>
+                    <span>Interactive 3D</span>
+                </div>
+            </div>
+
+            <div class="hero-media">
+                <div class="media-stage media-stage-hero" data-model-stage>
+                    <img
+                        class="media-fallback"
+                        src="/templates/obsidian_grid/assets/model-poster.svg"
+                        alt="Abstract technical object preview">
+
+                    <model-viewer
+                        src="/templates/obsidian_grid/assets/preview-model.glb"
+                        poster="/templates/obsidian_grid/assets/model-poster.svg"
+                        alt="Interactive 3D portfolio model"
+                        auto-rotate
+                        camera-controls
+                        interaction-prompt="none"
+                        shadow-intensity="1.2"
+                        exposure="1.05"
+                        touch-action="pan-y">
+                    </model-viewer>
+
+                    <div class="media-stage-top">
+                        <span>Interactive object / 01</span>
+                        <span>Drag to rotate</span>
+                    </div>
+
+                    <div class="media-stage-bottom">
+                        <span class="live-indicator">
+                            <span aria-hidden="true"></span>
+                            3D ready
+                        </span>
+                        <span>GLB · responsive</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-stat hero-stat-one">
+                <strong>12</strong>
+                <span>selected systems</span>
+            </div>
+
+            <div class="hero-stat hero-stat-two">
+                <strong>04</strong>
+                <span>connected disciplines</span>
+            </div>
+        </section>
+
+        <div class="section-guide" id="projects">
+            <div class="section-guide-left">
+                <span class="section-number">03</span>
+                <span class="section-name">Flexible showcase</span>
+            </div>
+            <span class="section-input">Possible blocks: image · caption · text · 3D model</span>
+        </div>
+
+        <section class="showcase">
+            <article class="project-card project-card-feature panel">
+                <div class="project-copy">
+                    <div class="card-kicker">Featured case study</div>
+                    <h2>Adaptive control interface</h2>
+                    <p>
+                        A modular control environment that makes complex machine
+                        behaviour easier to monitor, explain, and operate.
+                    </p>
+
+                    <div class="project-meta">
+                        <span>Interface systems</span>
+                        <span>2026</span>
+                    </div>
+                </div>
+
+                <div class="project-media">
+                    <img
+                        src="/templates/obsidian_grid/assets/project-interface.svg"
+                        alt="Abstract control interface illustration">
+                </div>
+            </article>
+
+            <article class="project-card project-card-media panel">
+                <div class="card-topline">
+                    <span>Visual block</span>
+                    <span>Image + caption</span>
+                </div>
+
+                <img
+                    class="project-card-image"
+                    src="/templates/obsidian_grid/assets/project-material.svg"
+                    alt="Abstract material study">
+
+                <div class="project-card-footer">
+                    <h3>Material behaviour study</h3>
+                    <span>Research / Form</span>
+                </div>
+            </article>
+
+            <article class="project-card project-card-text panel">
+                <div class="card-topline">
+                    <span>Editorial block</span>
+                    <span>Text only</span>
+                </div>
+
+                <div>
+                    <div class="large-index">03</div>
+                    <h3>Clarity before complexity.</h3>
+                    <p>
+                        Every project is arranged around a clear idea, strong
+                        hierarchy, and content that earns its space.
+                    </p>
+                </div>
+
+                <div class="signal-line" aria-hidden="true">
+                    <span></span>
+                </div>
+            </article>
+        </section>
+
+        <div class="section-guide" id="proof">
+            <div class="section-guide-left">
+                <span class="section-number">04</span>
+                <span class="section-name">Proof and process</span>
+            </div>
+            <span class="section-input">Bot inputs: repeated text blocks · metrics · project stages</span>
+        </div>
+
+        <section class="proof-panel panel">
+            <div class="proof-intro">
+                <div class="card-kicker">Evidence, not decoration</div>
+                <h2>Work shown through outcomes and decisions.</h2>
+                <p>
+                    This section can become results, services, responsibilities,
+                    milestones, or any repeated information the user provides.
+                </p>
+            </div>
+
+            <div class="metric-grid">
+                <article class="metric-card">
+                    <span class="metric-label">Delivery</span>
+                    <strong>22%</strong>
+                    <h3>Shorter build cycle</h3>
+                    <p>Clearer decisions reduced unnecessary revision.</p>
+                </article>
+
+                <article class="metric-card">
+                    <span class="metric-label">Adoption</span>
+                    <strong>35%</strong>
+                    <h3>Higher engagement</h3>
+                    <p>A simpler experience improved first-time use.</p>
+                </article>
+
+                <article class="metric-card">
+                    <span class="metric-label">Systems</span>
+                    <strong>06</strong>
+                    <h3>Connected touchpoints</h3>
+                    <p>One visual language across product and communication.</p>
+                </article>
+            </div>
+
+            <div class="process-rail">
+                <article class="process-step">
+                    <span>01</span>
+                    <div>
+                        <h3>Discover</h3>
+                        <p>Context, people, evidence, and constraints.</p>
+                    </div>
+                </article>
+
+                <article class="process-step">
+                    <span>02</span>
+                    <div>
+                        <h3>Structure</h3>
+                        <p>Information, priorities, and system direction.</p>
+                    </div>
+                </article>
+
+                <article class="process-step">
+                    <span>03</span>
+                    <div>
+                        <h3>Build</h3>
+                        <p>Design, implementation, testing, and refinement.</p>
+                    </div>
+                </article>
+
+                <article class="process-step">
+                    <span>04</span>
+                    <div>
+                        <h3>Release</h3>
+                        <p>Deployment, measurement, and continuous improvement.</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <div class="section-guide">
+            <div class="section-guide-left">
+                <span class="section-number">05</span>
+                <span class="section-name">Contact and footer</span>
+            </div>
+            <span class="section-input">Bot inputs: closing headline · short message · social identity</span>
+        </div>
+
+        <footer class="contact-panel panel" id="contact">
+            <div>
+                <div class="card-kicker">Available for selected work</div>
+                <h2>Have a complex idea worth making clear?</h2>
+            </div>
+
+            <div class="contact-actions">
+                <a href="#">Start a conversation <span>↗</span></a>
+                <div class="social-links">
+                    <a href="#">LinkedIn</a>
+                    <a href="#">GitHub</a>
+                    <a href="#">Email</a>
+                </div>
+            </div>
+
+            <div class="footer-line">
+                <span>© 2026 NOVA SYSTEMS</span>
+                <span>Built with DATUM</span>
+            </div>
+        </footer>
+    </main>
+
+    <script>
+        document.querySelectorAll("[data-model-stage]").forEach((stage) => {
+            const model = stage.querySelector("model-viewer");
+
+            if (!model) {
+                return;
+            }
+
+            model.addEventListener("load", () => {
+                stage.classList.add("model-ready");
+            });
+
+            model.addEventListener("error", () => {
+                stage.classList.remove("model-ready");
+            });
+        });
+    </script>
+</body>
+</html>
+
+```
+
+==================================================
+DIRECTORY: previews\obsidian_grid
+FILE: style.css
+RELATIVE PATH: previews\obsidian_grid\style.css
+==================================================
+```
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+:root {
+    --page: #08090b;
+    --page-soft: #0c0e11;
+    --panel: rgba(17, 19, 23, 0.88);
+    --panel-solid: #111318;
+    --panel-light: #171a20;
+    --line: rgba(255, 255, 255, 0.09);
+    --line-strong: rgba(255, 255, 255, 0.16);
+    --text: #f4f5f7;
+    --muted: rgba(244, 245, 247, 0.67);
+    --quiet: rgba(244, 245, 247, 0.38);
+    --accent: #9bb7ff;
+    --accent-soft: rgba(155, 183, 255, 0.14);
+    --max-width: 1240px;
+    --radius: 22px;
+    --radius-small: 15px;
+    --ease: 220ms ease;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    min-height: 100vh;
+    overflow-x: hidden;
+    color: var(--text);
+    background:
+        radial-gradient(circle at 14% 4%, rgba(114, 137, 197, 0.12), transparent 25%),
+        radial-gradient(circle at 90% 18%, rgba(255, 255, 255, 0.05), transparent 20%),
+        linear-gradient(145deg, #111318 0%, #08090b 42%, #060709 100%);
+    font-family: 'Inter', sans-serif;
+    line-height: 1.6;
+}
+
+a {
+    color: inherit;
+}
+
+::selection {
+    color: #050608;
+    background: #dce5ff;
+}
+
+.ambient {
+    position: fixed;
+    pointer-events: none;
+    z-index: 0;
+    filter: blur(110px);
+    opacity: 0.14;
+}
+
+.ambient-one {
+    width: 380px;
+    height: 380px;
+    left: -190px;
+    top: 25%;
+    background: var(--accent);
+}
+
+.ambient-two {
+    width: 300px;
+    height: 300px;
+    right: -160px;
+    bottom: 10%;
+    background: #ffffff;
+    opacity: 0.07;
+}
+
+.site-shell {
+    position: relative;
+    z-index: 1;
+    width: min(var(--max-width), calc(100% - 34px));
+    margin: 0 auto;
+    padding: 22px 0 48px;
+}
+
+.section-guide {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 22px;
+    min-height: 34px;
+    margin: 30px 2px 12px;
+    color: var(--quiet);
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 0.68rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.section-guide-first {
+    margin-top: 0;
+}
+
+.section-guide-left {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.section-number {
+    display: inline-grid;
+    place-items: center;
+    width: 27px;
+    height: 27px;
+    color: rgba(255, 255, 255, 0.72);
+    border: 1px solid var(--line-strong);
+    border-radius: 50%;
+    font-size: 0.6rem;
+}
+
+.section-name {
+    color: rgba(255, 255, 255, 0.68);
+    font-weight: 600;
+}
+
+.section-input {
+    text-align: right;
+}
+
+.site-nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 28px;
+    min-height: 74px;
+    padding: 14px 18px;
+    border: 1px solid var(--line);
+    border-radius: 18px;
+    background: rgba(14, 16, 20, 0.72);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+}
+
+.brand-lockup {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    text-decoration: none;
+}
+
+.brand-mark {
+    position: relative;
+    width: 31px;
+    height: 31px;
+    border: 1px solid rgba(255, 255, 255, 0.36);
+    border-radius: 9px 14px 9px 14px;
+    transform: rotate(8deg);
+}
+
+.brand-mark::before {
+    content: "";
+    position: absolute;
+    inset: 7px;
+    border-radius: 50%;
+    background: linear-gradient(145deg, #eef3ff, #7887ad 55%, #151820);
+}
+
+.brand-lockup strong,
+.brand-lockup small {
+    display: block;
+}
+
+.brand-lockup strong {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 0.9rem;
+    letter-spacing: 0.1em;
+}
+
+.brand-lockup small {
+    margin-top: 2px;
+    color: var(--quiet);
+    font-size: 0.7rem;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.nav-links a {
+    position: relative;
+    color: var(--muted);
+    text-decoration: none;
+    font-size: 0.84rem;
+    transition: color var(--ease);
+}
+
+.nav-links a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: -5px;
+    height: 1px;
+    background: var(--accent);
+    transform: scaleX(0);
+    transform-origin: right;
+    transition: transform var(--ease);
+}
+
+.nav-links a:hover {
+    color: var(--text);
+}
+
+.nav-links a:hover::after {
+    transform: scaleX(1);
+    transform-origin: left;
+}
+
+.panel {
+    position: relative;
+    overflow: hidden;
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    background:
+        linear-gradient(145deg, rgba(255, 255, 255, 0.025), transparent 42%),
+        var(--panel);
+    box-shadow: 0 22px 70px rgba(0, 0, 0, 0.24);
+}
+
+.panel-grid {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    opacity: 0.3;
+    background-image:
+        linear-gradient(rgba(255, 255, 255, 0.045) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.035) 1px, transparent 1px);
+    background-size: 100% 120px, 190px 100%;
+    mask-image: linear-gradient(to right, black, transparent 72%);
+}
+
+.hero-panel {
+    display: grid;
+    grid-template-columns: minmax(0, 0.94fr) minmax(390px, 1.06fr);
+    gap: 34px;
+    min-height: 570px;
+    padding: 38px;
+}
+
+.hero-copy {
+    position: relative;
+    z-index: 3;
+    align-self: center;
+    padding-bottom: 66px;
+}
+
+.eyebrow,
+.card-kicker {
+    color: var(--quiet);
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 0.68rem;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+}
+
+.eyebrow {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    margin-bottom: 22px;
+}
+
+.eyebrow-dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: var(--accent);
+    box-shadow: 0 0 18px rgba(155, 183, 255, 0.7);
+}
+
+.hero-copy h1 {
+    max-width: 10.5ch;
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: clamp(3rem, 5.5vw, 5.4rem);
+    font-weight: 600;
+    line-height: 0.98;
+    letter-spacing: -0.058em;
+    text-wrap: balance;
+}
+
+.hero-copy h1 span {
+    display: block;
+    color: rgba(244, 245, 247, 0.42);
+}
+
+.hero-copy > p {
+    max-width: 570px;
+    margin-top: 24px;
+    color: var(--muted);
+    font-size: 1rem;
+    line-height: 1.75;
+}
+
+.hero-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 9px;
+    margin-top: 25px;
+}
+
+.hero-tags span {
+    padding: 7px 11px;
+    color: rgba(255, 255, 255, 0.64);
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.02);
+    font-size: 0.72rem;
+}
+
+.hero-media {
+    position: relative;
+    z-index: 3;
+    min-width: 0;
+    align-self: stretch;
+}
+
+.media-stage {
+    position: relative;
+    overflow: hidden;
+    min-height: 100%;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 18px;
+    background:
+        radial-gradient(circle at 55% 35%, rgba(155, 183, 255, 0.13), transparent 30%),
+        linear-gradient(155deg, #1a1d23, #0b0d10 70%);
+}
+
+.media-stage::before,
+.media-stage::after {
+    content: "";
+    position: absolute;
+    z-index: 2;
+    pointer-events: none;
+}
+
+.media-stage::before {
+    inset: 15% -20%;
+    border: 1px solid rgba(255, 255, 255, 0.07);
+    border-radius: 50%;
+}
+
+.media-stage::after {
+    left: 50%;
+    top: 0;
+    bottom: 0;
+    width: 1px;
+    background: linear-gradient(transparent, rgba(255, 255, 255, 0.08), transparent);
+}
+
+.media-stage-hero {
+    min-height: 490px;
+}
+
+.media-fallback,
+.media-stage model-viewer,
+.hero-image {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+}
+
+.media-fallback,
+.hero-image {
+    z-index: 1;
+    object-fit: cover;
+    transition: opacity 350ms ease;
+}
+
+.media-stage model-viewer {
+    z-index: 1;
+    background: transparent;
+}
+
+.model-ready .media-fallback {
+    opacity: 0;
+}
+
+.media-stage-top,
+.media-stage-bottom {
+    position: absolute;
+    z-index: 5;
+    left: 18px;
+    right: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    color: rgba(255, 255, 255, 0.46);
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 0.63rem;
+    letter-spacing: 0.07em;
+    text-transform: uppercase;
+}
+
+.media-stage-top {
+    top: 16px;
+}
+
+.media-stage-bottom {
+    bottom: 16px;
+}
+
+.live-indicator {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+}
+
+.live-indicator > span {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: var(--accent);
+    box-shadow: 0 0 12px rgba(155, 183, 255, 0.7);
+}
+
+.hero-stat {
+    position: absolute;
+    z-index: 5;
+    bottom: 28px;
+    display: flex;
+    align-items: baseline;
+    gap: 9px;
+}
+
+.hero-stat-one {
+    left: 38px;
+}
+
+.hero-stat-two {
+    left: 238px;
+}
+
+.hero-stat strong {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 1.35rem;
+    font-weight: 500;
+}
+
+.hero-stat span {
+    color: var(--quiet);
+    font-size: 0.72rem;
+}
+
+.showcase {
+    display: grid;
+    grid-template-columns: 1.55fr 0.8fr;
+    grid-template-rows: minmax(280px, auto) minmax(230px, auto);
+    gap: 18px;
+}
+
+.showcase-single {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto;
+}
+
+.project-card {
+    min-width: 0;
+}
+
+.project-card-feature {
+    grid-row: 1 / 3;
+    display: grid;
+    grid-template-columns: minmax(0, 0.82fr) minmax(300px, 1.18fr);
+    min-height: 530px;
+}
+
+.project-copy {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 34px;
+}
+
+.project-copy h2,
+.proof-intro h2,
+.contact-panel h2 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-weight: 600;
+    letter-spacing: -0.045em;
+    text-wrap: balance;
+}
+
+.project-copy h2 {
+    margin-top: 14px;
+    font-size: clamp(2.1rem, 3.5vw, 3.7rem);
+    line-height: 1.02;
+}
+
+.project-copy p {
+    margin-top: 18px;
+    color: var(--muted);
+    line-height: 1.72;
+}
+
+.project-meta {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 18px;
+    margin-top: auto;
+    padding-top: 30px;
+    color: var(--quiet);
+    font-size: 0.74rem;
+}
+
+.project-media {
+    min-height: 360px;
+    padding: 16px;
+}
+
+.project-media > img,
+.project-card-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: var(--radius-small);
+}
+
+.compact-model-stage {
+    min-height: 100%;
+}
+
+.project-card-media,
+.project-card-text {
+    min-height: 255px;
+    padding: 20px;
+}
+
+.card-topline {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 16px;
+    color: var(--quiet);
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 0.62rem;
+    letter-spacing: 0.07em;
+    text-transform: uppercase;
+}
+
+.project-card-media {
+    display: grid;
+    grid-template-rows: auto minmax(130px, 1fr) auto;
+}
+
+.project-card-image {
+    min-height: 140px;
+}
+
+.project-card-footer {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 14px;
+    padding-top: 15px;
+}
+
+.project-card-footer h3,
+.project-card-text h3 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-weight: 600;
+}
+
+.project-card-footer h3 {
+    font-size: 1rem;
+}
+
+.project-card-footer span {
+    color: var(--quiet);
+    font-size: 0.7rem;
+    text-align: right;
+}
+
+.project-card-text {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.large-index {
+    margin-bottom: 5px;
+    color: rgba(155, 183, 255, 0.3);
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 3rem;
+    line-height: 1;
+}
+
+.project-card-text h3 {
+    max-width: 14ch;
+    font-size: 1.65rem;
+    line-height: 1.06;
+}
+
+.project-card-text p {
+    max-width: 38ch;
+    margin-top: 13px;
+    color: var(--muted);
+    font-size: 0.88rem;
+    line-height: 1.65;
+}
+
+.signal-line {
+    position: relative;
+    height: 18px;
+    margin-top: 20px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.signal-line span {
+    position: absolute;
+    left: 22%;
+    bottom: -1px;
+    width: 38%;
+    height: 1px;
+    background: var(--accent);
+    box-shadow: 0 0 14px rgba(155, 183, 255, 0.5);
+}
+
+.proof-panel {
+    padding: 30px;
+}
+
+.proof-intro {
+    display: grid;
+    grid-template-columns: minmax(0, 0.9fr) minmax(280px, 1.1fr);
+    gap: 36px;
+    align-items: end;
+    padding-bottom: 27px;
+}
+
+.proof-intro .card-kicker {
+    grid-column: 1 / -1;
+    margin-bottom: -18px;
+}
+
+.proof-intro h2 {
+    max-width: 13ch;
+    font-size: clamp(2rem, 3.4vw, 3.4rem);
+    line-height: 1.02;
+}
+
+.proof-intro p {
+    max-width: 570px;
+    color: var(--muted);
+}
+
+.metric-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    border-top: 1px solid var(--line);
+    border-left: 1px solid var(--line);
+}
+
+.metric-card {
+    min-height: 260px;
+    padding: 23px;
+    border-right: 1px solid var(--line);
+    border-bottom: 1px solid var(--line);
+    background:
+        radial-gradient(circle at 80% 10%, var(--accent-soft), transparent 30%),
+        rgba(255, 255, 255, 0.012);
+}
+
+.metric-label {
+    color: var(--quiet);
+    font-size: 0.67rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.metric-card strong {
+    display: block;
+    margin: 31px 0 14px;
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 3.7rem;
+    font-weight: 500;
+    line-height: 0.9;
+    letter-spacing: -0.07em;
+}
+
+.metric-card h3 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 1.05rem;
+}
+
+.metric-card p {
+    margin-top: 10px;
+    color: var(--muted);
+    font-size: 0.85rem;
+    line-height: 1.62;
+}
+
+.process-rail {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+    margin-top: 24px;
+    border-top: 1px solid var(--line);
+    border-bottom: 1px solid var(--line);
+}
+
+.process-step {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 15px;
+    padding: 22px 18px;
+    border-right: 1px solid var(--line);
+}
+
+.process-step:last-child {
+    border-right: 0;
+}
+
+.process-step > span {
+    color: var(--accent);
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 0.72rem;
+}
+
+.process-step h3 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 0.92rem;
+}
+
+.process-step p {
+    margin-top: 6px;
+    color: var(--quiet);
+    font-size: 0.76rem;
+    line-height: 1.55;
+}
+
+.contact-panel {
+    display: grid;
+    grid-template-columns: minmax(0, 1.15fr) minmax(280px, 0.85fr);
+    gap: 34px;
+    padding: 34px 34px 22px;
+}
+
+.contact-panel h2 {
+    max-width: 14ch;
+    margin-top: 13px;
+    font-size: clamp(2.2rem, 4vw, 4rem);
+    line-height: 1.02;
+}
+
+.contact-copy {
+    max-width: 580px;
+    margin-top: 17px;
+    color: var(--muted);
+}
+
+.contact-actions {
+    align-self: center;
+}
+
+.contact-actions > a {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 16px 0;
+    color: var(--text);
+    border-bottom: 1px solid var(--line-strong);
+    text-decoration: none;
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 1rem;
+}
+
+.contact-actions > a span {
+    color: var(--accent);
+}
+
+.social-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 17px;
+    margin-top: 18px;
+}
+
+.social-links a {
+    color: var(--quiet);
+    text-decoration: none;
+    font-size: 0.77rem;
+    transition: color var(--ease);
+}
+
+.social-links a:hover {
+    color: var(--text);
+}
+
+.footer-line {
+    grid-column: 1 / -1;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 18px;
+    margin-top: 22px;
+    padding-top: 18px;
+    color: var(--quiet);
+    border-top: 1px solid var(--line);
+    font-size: 0.7rem;
+}
+
+@media (max-width: 980px) {
+    .hero-panel {
+        grid-template-columns: 1fr;
+        min-height: auto;
+    }
+
+    .hero-copy {
+        padding-bottom: 88px;
+    }
+
+    .hero-media {
+        min-height: 470px;
+    }
+
+    .project-card-feature {
+        grid-template-columns: 1fr;
+    }
+
+    .project-copy {
+        min-height: 340px;
+    }
+
+    .project-media {
+        min-height: 390px;
+    }
+
+    .proof-intro {
+        grid-template-columns: 1fr;
+    }
+
+    .proof-intro .card-kicker {
+        grid-column: auto;
+        margin-bottom: 0;
+    }
+}
+
+@media (max-width: 760px) {
+    .site-shell {
+        width: min(var(--max-width), calc(100% - 20px));
+    }
+
+    .section-guide {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 5px;
+        margin-top: 24px;
+    }
+
+    .section-input {
+        padding-left: 39px;
+        text-align: left;
+    }
+
+    .site-nav {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .nav-links {
+        width: 100%;
+        justify-content: space-between;
+        padding-top: 11px;
+        border-top: 1px solid var(--line);
+    }
+
+    .hero-panel {
+        padding: 24px;
+    }
+
+    .hero-copy h1 {
+        font-size: clamp(2.65rem, 12vw, 4.5rem);
+    }
+
+    .hero-stat-two {
+        left: 205px;
+    }
+
+    .showcase {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto;
+    }
+
+    .project-card-feature {
+        grid-row: auto;
+    }
+
+    .contact-panel {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 520px) {
+    .hero-panel,
+    .proof-panel,
+    .contact-panel {
+        padding: 20px;
+    }
+
+    .hero-media {
+        min-height: 380px;
+    }
+
+    .media-stage-hero {
+        min-height: 380px;
+    }
+
+    .hero-stat {
+        display: none;
+    }
+
+    .hero-copy {
+        padding-bottom: 8px;
+    }
+
+    .project-copy {
+        min-height: auto;
+        padding: 25px;
+    }
+
+    .project-media {
+        min-height: 290px;
+    }
+
+    .proof-panel {
+        padding-left: 16px;
+        padding-right: 16px;
+    }
+
+    .process-step {
+        border-right: 0;
+        border-bottom: 1px solid var(--line);
+    }
+
+    .process-step:last-child {
+        border-bottom: 0;
+    }
+
+    .footer-line {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 5px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        transition-duration: 0.001ms !important;
+        animation-duration: 0.001ms !important;
+        animation-iteration-count: 1 !important;
+    }
+}
+
+
+/* DATUM dynamic extensions. The approved showroom CSS above remains unchanged. */
+
+.brand-logo-image {
+    width: 31px;
+    height: 31px;
+    border: 1px solid var(--line-strong);
+    border-radius: 9px;
+    object-fit: cover;
+}
+
+.hero-copy h1 {
+    white-space: pre-line;
+}
+
+.hero-panel-text-only {
+    grid-template-columns: minmax(0, 1fr);
+}
+
+.hero-panel-text-only .hero-copy {
+    max-width: 850px;
+    padding-bottom: 28px;
+}
+
+.hero-media-grid {
+    display: grid;
+    gap: 12px;
+    height: 100%;
+    min-height: 490px;
+}
+
+.hero-media-count-1 { grid-template-columns: 1fr; }
+.hero-media-count-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.hero-media-count-3 {
+    grid-template-columns: 1.35fr 0.8fr;
+    grid-template-rows: repeat(2, minmax(0, 1fr));
+}
+.hero-media-count-3 .hero-media-item:first-child { grid-row: 1 / 3; }
+.hero-media-count-4 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-rows: repeat(2, minmax(0, 1fr));
+}
+
+.hero-media-item {
+    min-height: 0;
+    height: 100%;
+}
+
+.hero-media-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.media-caption {
+    position: absolute;
+    z-index: 6;
+    left: 16px;
+    right: 16px;
+    bottom: 14px;
+    padding: 9px 11px;
+    color: rgba(255,255,255,.8);
+    border: 1px solid rgba(255,255,255,.09);
+    border-radius: 10px;
+    background: rgba(7,8,10,.72);
+    backdrop-filter: blur(12px);
+    font-size: .72rem;
+    line-height: 1.45;
+}
+
+.project-media-full {
+    grid-column: 1 / -1;
+    min-height: 520px;
+}
+
+.showcase-count-2 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-rows: minmax(340px, auto);
+}
+
+.showcase-count-2 .project-card-feature {
+    grid-row: auto;
+}
+
+.proof-card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    border-top: 1px solid var(--line);
+    border-left: 1px solid var(--line);
+}
+
+.proof-flex-card {
+    min-height: 265px;
+    padding: 22px;
+    border-right: 1px solid var(--line);
+    border-bottom: 1px solid var(--line);
+    background:
+        radial-gradient(circle at 80% 10%, var(--accent-soft), transparent 30%),
+        rgba(255,255,255,.012);
+}
+
+.proof-flex-card > strong {
+    display: block;
+    margin: 28px 0 14px;
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 3.5rem;
+    font-weight: 500;
+    line-height: .9;
+    letter-spacing: -.07em;
+}
+
+.proof-flex-card h3 {
+    margin-top: 14px;
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 1.05rem;
+}
+
+.proof-flex-card p {
+    margin-top: 9px;
+    color: var(--muted);
+    font-size: .85rem;
+    line-height: 1.62;
+}
+
+.proof-card-image,
+.proof-media-stage {
+    width: 100%;
+    height: 185px;
+    margin-top: 18px;
+    border-radius: 13px;
+    object-fit: cover;
+}
+
+.proof-media-stage { min-height: 185px; }
+
+.contact-media-grid {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 12px;
+    margin-top: 8px;
+}
+
+.contact-media-item {
+    position: relative;
+    min-height: 190px;
+    overflow: hidden;
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    background: #0b0d10;
+}
+
+.contact-media-item img {
+    width: 100%;
+    height: 100%;
+    min-height: 190px;
+    object-fit: cover;
+}
+
+.contact-media-item figcaption {
+    position: absolute;
+    left: 12px;
+    right: 12px;
+    bottom: 10px;
+    padding: 7px 9px;
+    border-radius: 9px;
+    background: rgba(7,8,10,.75);
+    color: var(--muted);
+    font-size: .7rem;
+}
+
+@media (max-width: 980px) {
+    .hero-media-count-2,
+    .hero-media-count-3,
+    .hero-media-count-4 {
+        min-height: 620px;
+    }
+
+    .showcase-count-2 {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 620px) {
+    .hero-media-count-2,
+    .hero-media-count-3,
+    .hero-media-count-4 {
+        grid-template-columns: 1fr;
+        grid-template-rows: none;
+        min-height: auto;
+    }
+
+    .hero-media-count-3 .hero-media-item:first-child { grid-row: auto; }
+    .hero-media-item { min-height: 320px; }
+    .project-media-full { min-height: 320px; }
+}
+
+.identity-extra-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 12px;
+    margin-top: 14px;
+}
+
+.identity-extra-card {
+    min-height: 180px;
+    padding: 18px;
+}
+
+.identity-extra-card h3 {
+    margin-top: 12px;
+    font-family: 'Space Grotesk', sans-serif;
+}
+
+.identity-extra-card p {
+    margin-top: 8px;
+    color: var(--muted);
+    font-size: .84rem;
+}
+
+.identity-card-image,
+.identity-media-stage {
+    width: 100%;
+    height: 145px;
+    margin-top: 13px;
+    border-radius: 12px;
+    object-fit: cover;
+}
+
+.identity-media-stage {
+    min-height: 145px;
+}
+
+```
+
+==================================================
+DIRECTORY: previews\obsidian_grid
+FILE: template_config.json
+RELATIVE PATH: previews\obsidian_grid\template_config.json
+==================================================
+```
+{
+  "name": "Obsidian Grid",
+  "slug": "obsidian_grid",
+  "category": "Futuristic",
+  "is_premium": true,
+  "preview_route": "/preview/template/obsidian_grid",
+  "sections": [
+    {
+      "order": 1,
+      "name": "Global Identity",
+      "description": "Optional descriptor or logo image. Saved brand details remain available."
+    },
+    {
+      "order": 2,
+      "name": "Signature Hero",
+      "description": "Any mix of headings, text, images, and one GLB model."
+    },
+    {
+      "order": 3,
+      "name": "Flexible Showcase",
+      "description": "Any ordered combination of text, images, captions, and one GLB model."
+    },
+    {
+      "order": 4,
+      "name": "Proof and Process",
+      "description": "Results, stages, text, images, or one GLB model."
+    },
+    {
+      "order": 5,
+      "name": "Contact and Footer",
+      "description": "Closing text, professional links, images, or one GLB model."
+    }
+  ]
+}
+```
+
+==================================================
+END OF CODEBASE CONTEXT
+==================================================
