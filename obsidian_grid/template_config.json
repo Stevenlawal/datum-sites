@@ -1,0 +1,34 @@
+{
+  "name": "Obsidian Grid",
+  "slug": "obsidian_grid",
+  "category": "Futuristic",
+  "is_premium": true,
+  "preview_route": "/preview/template/obsidian_grid",
+  "sections": [
+    {
+      "order": 1,
+      "name": "Global Identity",
+      "description": "Optional descriptor or logo image. Saved brand details remain available."
+    },
+    {
+      "order": 2,
+      "name": "Signature Hero",
+      "description": "Any mix of headings, text, images, and one GLB model."
+    },
+    {
+      "order": 3,
+      "name": "Flexible Showcase",
+      "description": "Any ordered combination of text, images, captions, and one GLB model."
+    },
+    {
+      "order": 4,
+      "name": "Proof and Process",
+      "description": "Results, stages, text, images, or one GLB model."
+    },
+    {
+      "order": 5,
+      "name": "Contact and Footer",
+      "description": "Closing text, professional links, images, or one GLB model."
+    }
+  ]
+}

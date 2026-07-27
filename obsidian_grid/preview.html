@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Obsidian Grid — a premium modular DATUM portfolio template.">
+    <title>Obsidian Grid | DATUM Preview</title>
+
+    <script
+        type="module"
+        src="https://ajax.googleapis.com/ajax/libs/model-viewer/3.4.0/model-viewer.min.js">
+    </script>
+
+    <link rel="stylesheet" href="/templates/obsidian_grid/style.css">
+</head>
+<body>
+    <div class="ambient ambient-one" aria-hidden="true"></div>
+    <div class="ambient ambient-two" aria-hidden="true"></div>
+
+    <main class="site-shell">
+        <div class="section-guide section-guide-first">
+            <div class="section-guide-left">
+                <span class="section-number">01</span>
+                <span class="section-name">Global identity</span>
+            </div>
+            <span class="section-input">Bot inputs: brand name · professional links</span>
+        </div>
+
+        <header class="site-nav">
+            <a class="brand-lockup" href="#hero">
+                <span class="brand-mark" aria-hidden="true"></span>
+                <span>
+                    <strong>NOVA SYSTEMS</strong>
+                    <small>Research · Design · Technology</small>
+                </span>
+            </a>
+
+            <nav class="nav-links" aria-label="Portfolio navigation">
+                <a href="#projects">Projects</a>
+                <a href="#proof">Proof</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </header>
+
+        <div class="section-guide">
+            <div class="section-guide-left">
+                <span class="section-number">02</span>
+                <span class="section-name">Signature hero</span>
+            </div>
+            <span class="section-input">Bot inputs: one headline · intro text · image or .glb</span>
+        </div>
+
+        <section class="hero-panel panel" id="hero">
+            <div class="panel-grid" aria-hidden="true"></div>
+            <div class="hero-copy">
+                <div class="eyebrow">
+                    <span class="eyebrow-dot" aria-hidden="true"></span>
+                    Digital product and systems studio
+                </div>
+
+                <h1>
+                    Ideas engineered
+                    <span>into useful systems.</span>
+                </h1>
+
+                <p>
+                    We turn research, strategy, and technical craft into products
+                    people can understand, use, and trust.
+                </p>
+
+                <div class="hero-tags" aria-label="Core disciplines">
+                    <span>Product systems</span>
+                    <span>Research</span>
+                    <span>Interactive 3D</span>
+                </div>
+            </div>
+
+            <div class="hero-media">
+                <div class="media-stage media-stage-hero" data-model-stage>
+                    <img
+                        class="media-fallback"
+                        src="/templates/obsidian_grid/assets/model-poster.svg"
+                        alt="Abstract technical object preview">
+
+                    <model-viewer
+                        src="/templates/obsidian_grid/assets/preview-model.glb"
+                        poster="/templates/obsidian_grid/assets/model-poster.svg"
+                        alt="Interactive 3D portfolio model"
+                        auto-rotate
+                        camera-controls
+                        interaction-prompt="none"
+                        shadow-intensity="1.2"
+                        exposure="1.05"
+                        touch-action="pan-y">
+                    </model-viewer>
+
+                    <div class="media-stage-top">
+                        <span>Interactive object / 01</span>
+                        <span>Drag to rotate</span>
+                    </div>
+
+                    <div class="media-stage-bottom">
+                        <span class="live-indicator">
+                            <span aria-hidden="true"></span>
+                            3D ready
+                        </span>
+                        <span>GLB · responsive</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-stat hero-stat-one">
+                <strong>12</strong>
+                <span>selected systems</span>
+            </div>
+
+            <div class="hero-stat hero-stat-two">
+                <strong>04</strong>
+                <span>connected disciplines</span>
+            </div>
+        </section>
+
+        <div class="section-guide" id="projects">
+            <div class="section-guide-left">
+                <span class="section-number">03</span>
+                <span class="section-name">Flexible showcase</span>
+            </div>
+            <span class="section-input">Possible blocks: image · caption · text · 3D model</span>
+        </div>
+
+        <section class="showcase">
+            <article class="project-card project-card-feature panel">
+                <div class="project-copy">
+                    <div class="card-kicker">Featured case study</div>
+                    <h2>Adaptive control interface</h2>
+                    <p>
+                        A modular control environment that makes complex machine
+                        behaviour easier to monitor, explain, and operate.
+                    </p>
+
+                    <div class="project-meta">
+                        <span>Interface systems</span>
+                        <span>2026</span>
+                    </div>
+                </div>
+
+                <div class="project-media">
+                    <img
+                        src="/templates/obsidian_grid/assets/project-interface.svg"
+                        alt="Abstract control interface illustration">
+                </div>
+            </article>
+
+            <article class="project-card project-card-media panel">
+                <div class="card-topline">
+                    <span>Visual block</span>
+                    <span>Image + caption</span>
+                </div>
+
+                <img
+                    class="project-card-image"
+                    src="/templates/obsidian_grid/assets/project-material.svg"
+                    alt="Abstract material study">
+
+                <div class="project-card-footer">
+                    <h3>Material behaviour study</h3>
+                    <span>Research / Form</span>
+                </div>
+            </article>
+
+            <article class="project-card project-card-text panel">
+                <div class="card-topline">
+                    <span>Editorial block</span>
+                    <span>Text only</span>
+                </div>
+
+                <div>
+                    <div class="large-index">03</div>
+                    <h3>Clarity before complexity.</h3>
+                    <p>
+                        Every project is arranged around a clear idea, strong
+                        hierarchy, and content that earns its space.
+                    </p>
+                </div>
+
+                <div class="signal-line" aria-hidden="true">
+                    <span></span>
+                </div>
+            </article>
+        </section>
+
+        <div class="section-guide" id="proof">
+            <div class="section-guide-left">
+                <span class="section-number">04</span>
+                <span class="section-name">Proof and process</span>
+            </div>
+            <span class="section-input">Bot inputs: repeated text blocks · metrics · project stages</span>
+        </div>
+
+        <section class="proof-panel panel">
+            <div class="proof-intro">
+                <div class="card-kicker">Evidence, not decoration</div>
+                <h2>Work shown through outcomes and decisions.</h2>
+                <p>
+                    This section can become results, services, responsibilities,
+                    milestones, or any repeated information the user provides.
+                </p>
+            </div>
+
+            <div class="metric-grid">
+                <article class="metric-card">
+                    <span class="metric-label">Delivery</span>
+                    <strong>22%</strong>
+                    <h3>Shorter build cycle</h3>
+                    <p>Clearer decisions reduced unnecessary revision.</p>
+                </article>
+
+                <article class="metric-card">
+                    <span class="metric-label">Adoption</span>
+                    <strong>35%</strong>
+                    <h3>Higher engagement</h3>
+                    <p>A simpler experience improved first-time use.</p>
+                </article>
+
+                <article class="metric-card">
+                    <span class="metric-label">Systems</span>
+                    <strong>06</strong>
+                    <h3>Connected touchpoints</h3>
+                    <p>One visual language across product and communication.</p>
+                </article>
+            </div>
+
+            <div class="process-rail">
+                <article class="process-step">
+                    <span>01</span>
+                    <div>
+                        <h3>Discover</h3>
+                        <p>Context, people, evidence, and constraints.</p>
+                    </div>
+                </article>
+
+                <article class="process-step">
+                    <span>02</span>
+                    <div>
+                        <h3>Structure</h3>
+                        <p>Information, priorities, and system direction.</p>
+                    </div>
+                </article>
+
+                <article class="process-step">
+                    <span>03</span>
+                    <div>
+                        <h3>Build</h3>
+                        <p>Design, implementation, testing, and refinement.</p>
+                    </div>
+                </article>
+
+                <article class="process-step">
+                    <span>04</span>
+                    <div>
+                        <h3>Release</h3>
+                        <p>Deployment, measurement, and continuous improvement.</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <div class="section-guide">
+            <div class="section-guide-left">
+                <span class="section-number">05</span>
+                <span class="section-name">Contact and footer</span>
+            </div>
+            <span class="section-input">Bot inputs: closing headline · short message · social identity</span>
+        </div>
+
+        <footer class="contact-panel panel" id="contact">
+            <div>
+                <div class="card-kicker">Available for selected work</div>
+                <h2>Have a complex idea worth making clear?</h2>
+            </div>
+
+            <div class="contact-actions">
+                <a href="#">Start a conversation <span>↗</span></a>
+                <div class="social-links">
+                    <a href="#">LinkedIn</a>
+                    <a href="#">GitHub</a>
+                    <a href="#">Email</a>
+                </div>
+            </div>
+
+            <div class="footer-line">
+                <span>© 2026 NOVA SYSTEMS</span>
+                <span>Built with DATUM</span>
+            </div>
+        </footer>
+    </main>
+
+    <script>
+        document.querySelectorAll("[data-model-stage]").forEach((stage) => {
+            const model = stage.querySelector("model-viewer");
+
+            if (!model) {
+                return;
+            }
+
+            model.addEventListener("load", () => {
+                stage.classList.add("model-ready");
+            });
+
+            model.addEventListener("error", () => {
+                stage.classList.remove("model-ready");
+            });
+        });
+    </script>
+</body>
+</html>

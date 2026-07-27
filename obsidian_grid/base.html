@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="{{ site.hero.text if site.hero else 'DATUM portfolio website' }}">
+    <title>{{ site.page_title or ((site.brand_name or 'DATUM') ~ ' | Portfolio') }}</title>
+
+    <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/3.4.0/model-viewer.min.js"></script>
+    <link rel="stylesheet" href="{{ site.stylesheet_url }}">
+</head>
+<body>
+    <div class="ambient ambient-one" aria-hidden="true"></div>
+    <div class="ambient ambient-two" aria-hidden="true"></div>
+
+    {% set hero = site.hero or {} %}
+    {% set showcase = site.showcase or {} %}
+    {% set proof = site.proof or {} %}
+    {% set contact = site.contact or {} %}
+    {% set template_assets = site.template_root ~ '/assets' %}
+
+    <main class="site-shell" id="top">
+        <div class="section-guide section-guide-first">
+            <div class="section-guide-left">
+                <span class="section-number">01</span>
+                <span class="section-name">Global identity</span>
+            </div>
+            <span class="section-input">Identity system</span>
+        </div>
+
+        <header class="site-nav">
+            <a class="brand-lockup" href="#top">
+                {% if site.brand_logo_url %}
+                    <img class="brand-logo-image" src="{{ site.brand_logo_url }}" alt="{{ site.brand_name }}">
+                {% else %}
+                    <span class="brand-mark" aria-hidden="true"></span>
+                {% endif %}
+                <span>
+                    <strong>{{ site.brand_name or 'YOUR BRAND' }}</strong>
+                    <small>{{ site.brand_descriptor or site.project_name or 'Selected work and ideas' }}</small>
+                </span>
+            </a>
+
+            {% if site.nav_links %}
+                <nav class="nav-links" aria-label="Portfolio navigation">
+                    {% for link in site.nav_links %}
+                        <a href="{{ link.href }}">{{ link.label }}</a>
+                    {% endfor %}
+                </nav>
+            {% endif %}
+        </header>
+
+        {% if site.identity_cards %}
+            <section class="identity-extra-grid">
+                {% for card in site.identity_cards %}
+                    <article class="identity-extra-card panel">
+                        <div class="card-kicker">{{ card.kicker or 'Identity detail' }}</div>
+                        {% if card.media_url %}
+                            {% if card.media_type == 'model_3d' %}
+                                <div class="media-stage identity-media-stage" data-model-stage>
+                                    <img class="media-fallback" src="{{ template_assets }}/model-poster.svg" alt="3D identity preview">
+                                    <model-viewer
+                                        src="{{ card.media_url }}"
+                                        poster="{{ template_assets }}/model-poster.svg"
+                                        alt="{{ card.media_alt or card.title }}"
+                                        auto-rotate camera-controls interaction-prompt="none"
+                                        shadow-intensity="1" exposure="1.05" touch-action="pan-y">
+                                    </model-viewer>
+                                </div>
+                            {% else %}
+                                <img class="identity-card-image" src="{{ card.media_url }}" alt="{{ card.media_alt or card.title }}">
+                            {% endif %}
+                        {% endif %}
+                        {% if card.title %}<h3>{{ card.title }}</h3>{% endif %}
+                        {% if card.body %}<p>{{ card.body }}</p>{% endif %}
+                    </article>
+                {% endfor %}
+            </section>
+        {% endif %}
+
+        {% if hero.visible %}
+            <div class="section-guide">
+                <div class="section-guide-left">
+                    <span class="section-number">02</span>
+                    <span class="section-name">Signature hero</span>
+                </div>
+                <span class="section-input">Primary statement and media</span>
+            </div>
+
+            <section class="hero-panel panel {% if not hero.media_items %}hero-panel-text-only{% endif %}" id="hero">
+                <div class="panel-grid" aria-hidden="true"></div>
+
+                {% if hero.heading or hero.text %}
+                    <div class="hero-copy">
+                        <div class="eyebrow">
+                            <span class="eyebrow-dot" aria-hidden="true"></span>
+                            {{ hero.eyebrow or 'Portfolio / Selected work' }}
+                        </div>
+
+                        {% if hero.heading %}
+                            <h1>{{ hero.heading }}</h1>
+                        {% endif %}
+
+                        {% if hero.text %}
+                            <p>{{ hero.text }}</p>
+                        {% endif %}
+
+                        {% if hero.tags %}
+                            <div class="hero-tags">
+                                {% for tag in hero.tags %}
+                                    <span>{{ tag }}</span>
+                                {% endfor %}
+                            </div>
+                        {% endif %}
+                    </div>
+                {% endif %}
+
+                {% if hero.media_items %}
+                    <div class="hero-media">
+                        <div class="hero-media-grid hero-media-count-{{ [hero.media_items|length, 4]|min }}">
+                            {% for media in hero.media_items %}
+                                {% if media.media_type == 'model_3d' %}
+                                    <div class="media-stage media-stage-hero hero-media-item" data-model-stage>
+                                        <img class="media-fallback" src="{{ template_assets }}/model-poster.svg" alt="3D model preview">
+                                        <model-viewer
+                                            src="{{ media.media_url }}"
+                                            poster="{{ template_assets }}/model-poster.svg"
+                                            alt="{{ media.media_alt or 'Interactive 3D model' }}"
+                                            auto-rotate
+                                            camera-controls
+                                            interaction-prompt="none"
+                                            shadow-intensity="1.2"
+                                            exposure="1.05"
+                                            touch-action="pan-y">
+                                        </model-viewer>
+                                        <div class="media-stage-top">
+                                            <span>Interactive object</span>
+                                            <span>Drag to rotate</span>
+                                        </div>
+                                        {% if media.caption %}
+                                            <div class="media-caption">{{ media.caption }}</div>
+                                        {% endif %}
+                                    </div>
+                                {% else %}
+                                    <figure class="media-stage media-stage-hero image-stage hero-media-item">
+                                        <img class="hero-image" src="{{ media.media_url }}" alt="{{ media.media_alt or 'Portfolio image' }}">
+                                        {% if media.caption %}
+                                            <figcaption class="media-caption">{{ media.caption }}</figcaption>
+                                        {% endif %}
+                                    </figure>
+                                {% endif %}
+                            {% endfor %}
+                        </div>
+                    </div>
+                {% endif %}
+
+                {% for stat in hero.stats %}
+                    <div class="hero-stat {% if loop.index == 1 %}hero-stat-one{% else %}hero-stat-two{% endif %}">
+                        <strong>{{ stat.value }}</strong>
+                        <span>{{ stat.label }}</span>
+                    </div>
+                {% endfor %}
+            </section>
+        {% endif %}
+
+        {% if showcase.visible %}
+            <div class="section-guide" id="projects">
+                <div class="section-guide-left">
+                    <span class="section-number">03</span>
+                    <span class="section-name">{{ showcase.title or 'Flexible showcase' }}</span>
+                </div>
+                <span class="section-input">Selected work and content blocks</span>
+            </div>
+
+            <section class="showcase {{ showcase.layout_class }}">
+                {% for card in showcase.cards %}
+                    <article class="project-card panel
+                        {% if loop.first and card.media_url %}project-card-feature
+                        {% elif card.media_url %}project-card-media
+                        {% else %}project-card-text{% endif %}">
+
+                        {% if loop.first and card.media_url %}
+                            {% if card.title or card.body %}
+                                <div class="project-copy">
+                                    <div class="card-kicker">{{ card.kicker or 'Featured project' }}</div>
+                                    {% if card.title %}<h2>{{ card.title }}</h2>{% endif %}
+                                    {% if card.body %}<p>{{ card.body }}</p>{% endif %}
+                                </div>
+                            {% endif %}
+
+                            <div class="project-media {% if not card.title and not card.body %}project-media-full{% endif %}">
+                                {% if card.media_type == 'model_3d' %}
+                                    <div class="media-stage compact-model-stage" data-model-stage>
+                                        <img class="media-fallback" src="{{ template_assets }}/model-poster.svg" alt="3D project preview">
+                                        <model-viewer
+                                            src="{{ card.media_url }}"
+                                            poster="{{ template_assets }}/model-poster.svg"
+                                            alt="{{ card.media_alt or card.title }}"
+                                            auto-rotate camera-controls interaction-prompt="none"
+                                            shadow-intensity="1" exposure="1.05" touch-action="pan-y">
+                                        </model-viewer>
+                                    </div>
+                                {% else %}
+                                    <img src="{{ card.media_url }}" alt="{{ card.media_alt or card.title }}">
+                                {% endif %}
+                            </div>
+                        {% elif card.media_url %}
+                            <div class="card-topline">
+                                <span>{{ card.kicker or 'Visual block' }}</span>
+                                <span>{{ '3D model' if card.media_type == 'model_3d' else 'Image' }}</span>
+                            </div>
+
+                            {% if card.media_type == 'model_3d' %}
+                                <div class="media-stage compact-model-stage" data-model-stage>
+                                    <img class="media-fallback" src="{{ template_assets }}/model-poster.svg" alt="3D project preview">
+                                    <model-viewer
+                                        src="{{ card.media_url }}"
+                                        poster="{{ template_assets }}/model-poster.svg"
+                                        alt="{{ card.media_alt or card.title }}"
+                                        auto-rotate camera-controls interaction-prompt="none"
+                                        shadow-intensity="1" exposure="1.05" touch-action="pan-y">
+                                    </model-viewer>
+                                </div>
+                            {% else %}
+                                <img class="project-card-image" src="{{ card.media_url }}" alt="{{ card.media_alt or card.title }}">
+                            {% endif %}
+
+                            {% if card.title or card.body %}
+                                <div class="project-card-footer">
+                                    {% if card.title %}<h3>{{ card.title }}</h3>{% endif %}
+                                    {% if card.body %}<span>{{ card.body }}</span>{% endif %}
+                                </div>
+                            {% endif %}
+                        {% else %}
+                            <div class="card-topline">
+                                <span>{{ card.kicker or 'Editorial block' }}</span>
+                                <span>{{ "%02d" % loop.index }}</span>
+                            </div>
+                            <div>
+                                <div class="large-index">{{ "%02d" % loop.index }}</div>
+                                {% if card.title %}<h3>{{ card.title }}</h3>{% endif %}
+                                {% if card.body %}<p>{{ card.body }}</p>{% endif %}
+                            </div>
+                            <div class="signal-line" aria-hidden="true"><span></span></div>
+                        {% endif %}
+                    </article>
+                {% endfor %}
+            </section>
+        {% endif %}
+
+        {% if proof.visible %}
+            <div class="section-guide" id="proof">
+                <div class="section-guide-left">
+                    <span class="section-number">04</span>
+                    <span class="section-name">{{ proof.title or 'Proof and process' }}</span>
+                </div>
+                <span class="section-input">Outcomes, media, services, or stages</span>
+            </div>
+
+            <section class="proof-panel panel">
+                <div class="proof-intro">
+                    <div class="card-kicker">{{ proof.kicker or 'Evidence and method' }}</div>
+                    {% if proof.heading %}<h2>{{ proof.heading }}</h2>{% endif %}
+                    {% if proof.text %}<p>{{ proof.text }}</p>{% endif %}
+                </div>
+
+                {% if proof.cards %}
+                    <div class="proof-card-grid">
+                        {% for card in proof.cards %}
+                            <article class="proof-flex-card proof-flex-card-{{ card.kind }}">
+                                <div class="metric-label">{{ card.label or ('Item ' ~ loop.index) }}</div>
+
+                                {% if card.media_url %}
+                                    {% if card.media_type == 'model_3d' %}
+                                        <div class="media-stage proof-media-stage" data-model-stage>
+                                            <img class="media-fallback" src="{{ template_assets }}/model-poster.svg" alt="3D evidence preview">
+                                            <model-viewer
+                                                src="{{ card.media_url }}"
+                                                poster="{{ template_assets }}/model-poster.svg"
+                                                alt="{{ card.media_alt or card.title }}"
+                                                auto-rotate camera-controls interaction-prompt="none"
+                                                shadow-intensity="1" exposure="1.05" touch-action="pan-y">
+                                            </model-viewer>
+                                        </div>
+                                    {% else %}
+                                        <img class="proof-card-image" src="{{ card.media_url }}" alt="{{ card.media_alt or card.title }}">
+                                    {% endif %}
+                                {% else %}
+                                    <strong>{{ card.metric or ("%02d" % loop.index) }}</strong>
+                                {% endif %}
+
+                                {% if card.title %}<h3>{{ card.title }}</h3>{% endif %}
+                                {% if card.body %}<p>{{ card.body }}</p>{% endif %}
+                            </article>
+                        {% endfor %}
+                    </div>
+                {% endif %}
+
+                {% if proof.steps %}
+                    <div class="process-rail">
+                        {% for step in proof.steps %}
+                            <article class="process-step">
+                                <span>{{ "%02d" % loop.index }}</span>
+                                <div>
+                                    <h3>{{ step.title }}</h3>
+                                    <p>{{ step.body }}</p>
+                                </div>
+                            </article>
+                        {% endfor %}
+                    </div>
+                {% endif %}
+            </section>
+        {% endif %}
+
+        {% if contact.visible %}
+            <div class="section-guide">
+                <div class="section-guide-left">
+                    <span class="section-number">05</span>
+                    <span class="section-name">Contact and footer</span>
+                </div>
+                <span class="section-input">Closing identity</span>
+            </div>
+
+            <footer class="contact-panel panel" id="contact">
+                <div>
+                    <div class="card-kicker">{{ contact.kicker or 'Start a conversation' }}</div>
+                    {% if contact.heading %}<h2>{{ contact.heading }}</h2>{% endif %}
+                    {% if contact.text %}<p class="contact-copy">{{ contact.text }}</p>{% endif %}
+                </div>
+
+                <div class="contact-actions">
+                    {% if contact.primary_url %}
+                        <a href="{{ contact.primary_url }}" rel="noopener noreferrer">
+                            {{ contact.primary_label or 'Get in touch' }} <span>↗</span>
+                        </a>
+                    {% endif %}
+                    {% if contact.links %}
+                        <div class="social-links">
+                            {% for link in contact.links %}
+                                <a href="{{ link.url }}" rel="noopener noreferrer">{{ link.label }}</a>
+                            {% endfor %}
+                        </div>
+                    {% endif %}
+                </div>
+
+                {% if contact.media_items %}
+                    <div class="contact-media-grid">
+                        {% for media in contact.media_items %}
+                            {% if media.media_type == 'model_3d' %}
+                                <div class="media-stage contact-media-item" data-model-stage>
+                                    <img class="media-fallback" src="{{ template_assets }}/model-poster.svg" alt="3D contact preview">
+                                    <model-viewer
+                                        src="{{ media.media_url }}"
+                                        poster="{{ template_assets }}/model-poster.svg"
+                                        alt="{{ media.media_alt }}"
+                                        auto-rotate camera-controls interaction-prompt="none"
+                                        shadow-intensity="1" exposure="1.05" touch-action="pan-y">
+                                    </model-viewer>
+                                </div>
+                            {% else %}
+                                <figure class="contact-media-item">
+                                    <img src="{{ media.media_url }}" alt="{{ media.media_alt }}">
+                                    {% if media.caption %}<figcaption>{{ media.caption }}</figcaption>{% endif %}
+                                </figure>
+                            {% endif %}
+                        {% endfor %}
+                    </div>
+                {% endif %}
+
+                <div class="footer-line">
+                    <span>{{ contact.footer_left }}</span>
+                    <span>{{ contact.footer_right }}</span>
+                </div>
+            </footer>
+        {% endif %}
+    </main>
+
+    <script>
+        document.querySelectorAll("[data-model-stage]").forEach((stage) => {
+            const model = stage.querySelector("model-viewer");
+            if (!model) return;
+            model.addEventListener("load", () => stage.classList.add("model-ready"));
+            model.addEventListener("error", () => stage.classList.remove("model-ready"));
+        });
+    </script>
+</body>
+</html>

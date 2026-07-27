@@ -1,0 +1,47 @@
+<svg width="1000" height="820" viewBox="0 0 1000 820" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="100" y1="80" x2="900" y2="760" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1D222B"/>
+      <stop offset="0.55" stop-color="#0C0F14"/>
+      <stop offset="1" stop-color="#090B0E"/>
+    </linearGradient>
+    <linearGradient id="metal" x1="281" y1="184" x2="718" y2="635" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F2F5FA"/>
+      <stop offset="0.16" stop-color="#76839C"/>
+      <stop offset="0.36" stop-color="#E6EBF5"/>
+      <stop offset="0.56" stop-color="#202630"/>
+      <stop offset="0.76" stop-color="#AAB5CD"/>
+      <stop offset="1" stop-color="#11151C"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(570 363) rotate(90) scale(300)">
+      <stop stop-color="#9BB7FF" stop-opacity="0.32"/>
+      <stop offset="1" stop-color="#9BB7FF" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="shadow" x="160" y="90" width="700" height="650" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="38" stdDeviation="32" flood-color="#000000" flood-opacity="0.48"/>
+    </filter>
+  </defs>
+
+  <rect width="1000" height="820" fill="url(#bg)"/>
+  <circle cx="570" cy="363" r="300" fill="url(#glow)"/>
+
+  <g opacity="0.22">
+    <circle cx="500" cy="410" r="245" stroke="white"/>
+    <circle cx="500" cy="410" r="175" stroke="white"/>
+    <path d="M0 410H1000" stroke="white" stroke-opacity="0.42"/>
+    <path d="M500 0V820" stroke="white" stroke-opacity="0.34"/>
+  </g>
+
+  <g filter="url(#shadow)">
+    <path d="M274 402C270 277 362 186 486 170C595 156 668 195 735 190C814 184 867 257 848 345C829 435 755 470 711 539C666 609 621 657 532 652C437 646 404 600 332 583C254 565 277 482 274 402Z" fill="url(#metal)"/>
+    <path d="M382 402C377 332 430 279 500 271C572 263 621 291 667 287C721 283 758 329 746 385C734 444 686 467 655 509C622 553 591 579 537 573C478 567 457 538 414 526C366 514 386 449 382 402Z" fill="#090B0E"/>
+    <path d="M441 400C439 363 466 334 504 330C543 326 569 341 594 339C623 337 643 362 637 391C630 422 605 434 589 456C571 479 554 493 525 490C493 486 482 471 459 465C433 459 443 425 441 400Z" fill="url(#metal)" opacity="0.86"/>
+  </g>
+
+  <g opacity="0.42">
+    <path d="M80 160H270" stroke="white"/>
+    <path d="M730 665H920" stroke="white"/>
+    <path d="M80 160V190" stroke="white"/>
+    <path d="M920 635V665" stroke="white"/>
+  </g>
+</svg>
